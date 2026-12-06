@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 36,
+  "cells": [
+    {
+      "n": 58,
+      "d": 1
+    },
+    {
+      "n": 37,
+      "d": 1
+    },
+    {
+      "n": 135,
+      "d": 1
+    },
+    {
+      "n": 118,
+      "d": 1
+    },
+    {
+      "n": 136,
+      "d": 1
+    },
+    {
+      "n": 128,
+      "d": 1
+    },
+    {
+      "n": 129,
+      "d": 1
+    },
+    {
+      "n": 185,
+      "d": 1
+    },
+    {
+      "n": 81,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 3,
+  "pair": [
+    1,
+    8
+  ],
+  "prompt": "sum",
+  "equation": "37 + 81 = 118",
+  "explanation": "37 plus 81 equals 118.",
+  "alt": "Beequation Pro number puzzle, Hive No. 36. 9 pointy-top hexagon cells, read row by row from left to right: 58, 37, 135, 118, 136, 128, 129, 185, 81. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
