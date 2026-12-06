@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 37,
+  "cells": [
+    {
+      "n": 27,
+      "d": 1
+    },
+    {
+      "n": 219,
+      "d": 1
+    },
+    {
+      "n": 15,
+      "d": 1
+    },
+    {
+      "n": 9,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    },
+    {
+      "n": 66,
+      "d": 1
+    },
+    {
+      "n": 217,
+      "d": 1
+    },
+    {
+      "n": 13,
+      "d": 1
+    },
+    {
+      "n": 2,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 0,
+  "pair": [
+    3,
+    4
+  ],
+  "prompt": "product",
+  "equation": "9 × 3 = 27",
+  "explanation": "9 times 3 equals 27.",
+  "alt": "Beequation Pro number puzzle, Hive No. 37. 9 pointy-top hexagon cells, read row by row from left to right: 27, 219, 15, 9, 3, 66, 217, 13, 2. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
