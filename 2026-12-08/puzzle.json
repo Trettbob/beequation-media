@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 38,
+  "cells": [
+    {
+      "n": 8,
+      "d": 1
+    },
+    {
+      "n": 120,
+      "d": 1
+    },
+    {
+      "n": 165,
+      "d": 1
+    },
+    {
+      "n": 33,
+      "d": 1
+    },
+    {
+      "n": 82,
+      "d": 1
+    },
+    {
+      "n": 16,
+      "d": 1
+    },
+    {
+      "n": 144,
+      "d": 1
+    },
+    {
+      "n": 15,
+      "d": 1
+    },
+    {
+      "n": 95,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 1,
+  "pair": [
+    0,
+    7
+  ],
+  "prompt": "product",
+  "equation": "8 × 15 = 120",
+  "explanation": "8 times 15 equals 120.",
+  "alt": "Beequation Pro number puzzle, Hive No. 38. 9 pointy-top hexagon cells, read row by row from left to right: 8, 120, 165, 33, 82, 16, 144, 15, 95. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
