@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "mode": "add",
+  "variant": "kids",
+  "tier": 3,
+  "seed": null,
+  "hive": null,
+  "cells": [
+    {
+      "n": 5,
+      "d": 1
+    },
+    {
+      "n": 6,
+      "d": 1
+    },
+    {
+      "n": 8,
+      "d": 1
+    },
+    {
+      "n": 18,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 2,
+  "pair": [
+    0,
+    4
+  ],
+  "prompt": "sum",
+  "equation": "5 + 3 = 8",
+  "explanation": "5 plus 3 equals 8.",
+  "alt": "Beequation Kids number puzzle. 5 pointy-top hexagon cells, read row by row from left to right: 5, 6, 8, 18, 3. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
