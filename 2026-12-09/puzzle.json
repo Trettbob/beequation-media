@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 39,
+  "cells": [
+    {
+      "n": 6,
+      "d": 1
+    },
+    {
+      "n": 21,
+      "d": 1
+    },
+    {
+      "n": 212,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 140,
+      "d": 1
+    },
+    {
+      "n": 7,
+      "d": 1
+    },
+    {
+      "n": 210,
+      "d": 1
+    },
+    {
+      "n": 40,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 1,
+  "pair": [
+    5,
+    8
+  ],
+  "prompt": "product",
+  "equation": "7 × 3 = 21",
+  "explanation": "7 times 3 equals 21.",
+  "alt": "Beequation Pro number puzzle, Hive No. 39. 9 pointy-top hexagon cells, read row by row from left to right: 6, 21, 212, 11, 140, 7, 210, 40, 3. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
