@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 40,
+  "cells": [
+    {
+      "n": 39,
+      "d": 1
+    },
+    {
+      "n": 70,
+      "d": 1
+    },
+    {
+      "n": 95,
+      "d": 1
+    },
+    {
+      "n": 6,
+      "d": 1
+    },
+    {
+      "n": 13,
+      "d": 1
+    },
+    {
+      "n": 96,
+      "d": 1
+    },
+    {
+      "n": 182,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    },
+    {
+      "n": 73,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 6,
+  "pair": [
+    4,
+    7
+  ],
+  "prompt": "product",
+  "equation": "13 × 14 = 182",
+  "explanation": "13 times 14 equals 182.",
+  "alt": "Beequation Pro number puzzle, Hive No. 40. 9 pointy-top hexagon cells, read row by row from left to right: 39, 70, 95, 6, 13, 96, 182, 14, 73. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
