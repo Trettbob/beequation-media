@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 41,
+  "cells": [
+    {
+      "n": 175,
+      "d": 1
+    },
+    {
+      "n": 112,
+      "d": 1
+    },
+    {
+      "n": 149,
+      "d": 1
+    },
+    {
+      "n": 102,
+      "d": 1
+    },
+    {
+      "n": 37,
+      "d": 1
+    },
+    {
+      "n": 113,
+      "d": 1
+    },
+    {
+      "n": 169,
+      "d": 1
+    },
+    {
+      "n": 168,
+      "d": 1
+    },
+    {
+      "n": 36,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 2,
+  "pair": [
+    1,
+    4
+  ],
+  "prompt": "sum",
+  "equation": "112 + 37 = 149",
+  "explanation": "112 plus 37 equals 149.",
+  "alt": "Beequation Pro number puzzle, Hive No. 41. 9 pointy-top hexagon cells, read row by row from left to right: 175, 112, 149, 102, 37, 113, 169, 168, 36. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
