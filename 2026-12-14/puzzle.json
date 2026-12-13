@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 44,
+  "cells": [
+    {
+      "n": 55,
+      "d": 1
+    },
+    {
+      "n": 65,
+      "d": 1
+    },
+    {
+      "n": 137,
+      "d": 1
+    },
+    {
+      "n": 199,
+      "d": 1
+    },
+    {
+      "n": 50,
+      "d": 1
+    },
+    {
+      "n": 23,
+      "d": 1
+    },
+    {
+      "n": 82,
+      "d": 1
+    },
+    {
+      "n": 66,
+      "d": 1
+    },
+    {
+      "n": 109,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 2,
+  "pair": [
+    0,
+    6
+  ],
+  "prompt": "sum",
+  "equation": "55 + 82 = 137",
+  "explanation": "55 plus 82 equals 137.",
+  "alt": "Beequation Pro number puzzle, Hive No. 44. 9 pointy-top hexagon cells, read row by row from left to right: 55, 65, 137, 199, 50, 23, 82, 66, 109. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
