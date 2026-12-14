@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 45,
+  "cells": [
+    {
+      "n": 90,
+      "d": 1
+    },
+    {
+      "n": 4,
+      "d": 1
+    },
+    {
+      "n": 110,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    },
+    {
+      "n": 12,
+      "d": 1
+    },
+    {
+      "n": 88,
+      "d": 1
+    },
+    {
+      "n": 87,
+      "d": 1
+    },
+    {
+      "n": 2,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 5,
+  "pair": [
+    1,
+    4
+  ],
+  "prompt": "product",
+  "equation": "4 × 3 = 12",
+  "explanation": "4 times 3 equals 12.",
+  "alt": "Beequation Pro number puzzle, Hive No. 45. 9 pointy-top hexagon cells, read row by row from left to right: 90, 4, 110, 14, 3, 12, 88, 87, 2. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
