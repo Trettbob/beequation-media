@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "mode": "add",
+  "variant": "kids",
+  "tier": 3,
+  "seed": null,
+  "hive": null,
+  "cells": [
+    {
+      "n": 10,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    },
+    {
+      "n": 19,
+      "d": 1
+    },
+    {
+      "n": 7,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 0,
+  "pair": [
+    3,
+    4
+  ],
+  "prompt": "sum",
+  "equation": "7 + 3 = 10",
+  "explanation": "7 plus 3 equals 10.",
+  "alt": "Beequation Kids number puzzle. 5 pointy-top hexagon cells, read row by row from left to right: 10, 14, 19, 7, 3. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
