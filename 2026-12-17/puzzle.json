@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-17",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 47,
+  "cells": [
+    {
+      "n": 12,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 90,
+      "d": 1
+    },
+    {
+      "n": 55,
+      "d": 1
+    },
+    {
+      "n": 126,
+      "d": 1
+    },
+    {
+      "n": 134,
+      "d": 1
+    },
+    {
+      "n": 9,
+      "d": 1
+    },
+    {
+      "n": 124,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 4,
+  "pair": [
+    6,
+    8
+  ],
+  "prompt": "product",
+  "equation": "9 × 14 = 126",
+  "explanation": "9 times 14 equals 126.",
+  "alt": "Beequation Pro number puzzle, Hive No. 47. 9 pointy-top hexagon cells, read row by row from left to right: 12, 11, 90, 55, 126, 134, 9, 124, 14. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
