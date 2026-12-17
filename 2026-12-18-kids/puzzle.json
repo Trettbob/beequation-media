@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "mode": "add",
+  "variant": "kids",
+  "tier": 3,
+  "seed": null,
+  "hive": null,
+  "cells": [
+    {
+      "n": 2,
+      "d": 1
+    },
+    {
+      "n": 6,
+      "d": 1
+    },
+    {
+      "n": 19,
+      "d": 1
+    },
+    {
+      "n": 10,
+      "d": 1
+    },
+    {
+      "n": 16,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 4,
+  "pair": [
+    1,
+    3
+  ],
+  "prompt": "sum",
+  "equation": "6 + 10 = 16",
+  "explanation": "6 plus 10 equals 16.",
+  "alt": "Beequation Kids number puzzle. 5 pointy-top hexagon cells, read row by row from left to right: 2, 6, 19, 10, 16. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
