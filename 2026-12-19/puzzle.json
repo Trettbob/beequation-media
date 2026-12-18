@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-19",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 49,
+  "cells": [
+    {
+      "n": 109,
+      "d": 1
+    },
+    {
+      "n": 90,
+      "d": 1
+    },
+    {
+      "n": 119,
+      "d": 1
+    },
+    {
+      "n": 127,
+      "d": 1
+    },
+    {
+      "n": 126,
+      "d": 1
+    },
+    {
+      "n": 34,
+      "d": 1
+    },
+    {
+      "n": 17,
+      "d": 1
+    },
+    {
+      "n": 15,
+      "d": 1
+    },
+    {
+      "n": 196,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 4,
+  "pair": [
+    0,
+    6
+  ],
+  "prompt": "sum",
+  "equation": "109 + 17 = 126",
+  "explanation": "109 plus 17 equals 126.",
+  "alt": "Beequation Pro number puzzle, Hive No. 49. 9 pointy-top hexagon cells, read row by row from left to right: 109, 90, 119, 127, 126, 34, 17, 15, 196. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
