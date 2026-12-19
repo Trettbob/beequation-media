@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-20",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 50,
+  "cells": [
+    {
+      "n": 9,
+      "d": 1
+    },
+    {
+      "n": 15,
+      "d": 1
+    },
+    {
+      "n": 135,
+      "d": 1
+    },
+    {
+      "n": 17,
+      "d": 1
+    },
+    {
+      "n": 6,
+      "d": 1
+    },
+    {
+      "n": 100,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 49,
+      "d": 1
+    },
+    {
+      "n": 12,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 2,
+  "pair": [
+    0,
+    1
+  ],
+  "prompt": "product",
+  "equation": "9 × 15 = 135",
+  "explanation": "9 times 15 equals 135.",
+  "alt": "Beequation Pro number puzzle, Hive No. 50. 9 pointy-top hexagon cells, read row by row from left to right: 9, 15, 135, 17, 6, 100, 11, 49, 12. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
