@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 51,
+  "cells": [
+    {
+      "n": 38,
+      "d": 1
+    },
+    {
+      "n": 231,
+      "d": 1
+    },
+    {
+      "n": 129,
+      "d": 1
+    },
+    {
+      "n": 139,
+      "d": 1
+    },
+    {
+      "n": 229,
+      "d": 1
+    },
+    {
+      "n": 144,
+      "d": 1
+    },
+    {
+      "n": 120,
+      "d": 1
+    },
+    {
+      "n": 102,
+      "d": 1
+    },
+    {
+      "n": 227,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 1,
+  "pair": [
+    2,
+    7
+  ],
+  "prompt": "sum",
+  "equation": "129 + 102 = 231",
+  "explanation": "129 plus 102 equals 231.",
+  "alt": "Beequation Pro number puzzle, Hive No. 51. 9 pointy-top hexagon cells, read row by row from left to right: 38, 231, 129, 139, 229, 144, 120, 102, 227. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
