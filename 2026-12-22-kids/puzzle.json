@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "mode": "add",
+  "variant": "kids",
+  "tier": 3,
+  "seed": null,
+  "hive": null,
+  "cells": [
+    {
+      "n": 2,
+      "d": 1
+    },
+    {
+      "n": 18,
+      "d": 1
+    },
+    {
+      "n": 16,
+      "d": 1
+    },
+    {
+      "n": 13,
+      "d": 1
+    },
+    {
+      "n": 5,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 1,
+  "pair": [
+    0,
+    2
+  ],
+  "prompt": "sum",
+  "equation": "2 + 16 = 18",
+  "explanation": "2 plus 16 equals 18.",
+  "alt": "Beequation Kids number puzzle. 5 pointy-top hexagon cells, read row by row from left to right: 2, 18, 16, 13, 5. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
