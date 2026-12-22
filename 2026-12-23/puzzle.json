@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 53,
+  "cells": [
+    {
+      "n": 12,
+      "d": 1
+    },
+    {
+      "n": 226,
+      "d": 1
+    },
+    {
+      "n": 179,
+      "d": 1
+    },
+    {
+      "n": 99,
+      "d": 1
+    },
+    {
+      "n": 214,
+      "d": 1
+    },
+    {
+      "n": 137,
+      "d": 1
+    },
+    {
+      "n": 117,
+      "d": 1
+    },
+    {
+      "n": 109,
+      "d": 1
+    },
+    {
+      "n": 116,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 1,
+  "pair": [
+    0,
+    4
+  ],
+  "prompt": "sum",
+  "equation": "12 + 214 = 226",
+  "explanation": "12 plus 214 equals 226.",
+  "alt": "Beequation Pro number puzzle, Hive No. 53. 9 pointy-top hexagon cells, read row by row from left to right: 12, 226, 179, 99, 214, 137, 117, 109, 116. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
