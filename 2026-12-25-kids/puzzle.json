@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "mode": "add",
+  "variant": "kids",
+  "tier": 3,
+  "seed": null,
+  "hive": null,
+  "cells": [
+    {
+      "n": 1,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    },
+    {
+      "n": 9,
+      "d": 1
+    },
+    {
+      "n": 7,
+      "d": 1
+    },
+    {
+      "n": 6,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 3,
+  "pair": [
+    0,
+    4
+  ],
+  "prompt": "sum",
+  "equation": "1 + 6 = 7",
+  "explanation": "1 plus 6 equals 7.",
+  "alt": "Beequation Kids number puzzle. 5 pointy-top hexagon cells, read row by row from left to right: 1, 14, 9, 7, 6. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
