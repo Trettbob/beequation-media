@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-25",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 55,
+  "cells": [
+    {
+      "n": 8,
+      "d": 1
+    },
+    {
+      "n": 103,
+      "d": 1
+    },
+    {
+      "n": 70,
+      "d": 1
+    },
+    {
+      "n": 84,
+      "d": 1
+    },
+    {
+      "n": 91,
+      "d": 1
+    },
+    {
+      "n": 90,
+      "d": 1
+    },
+    {
+      "n": 10,
+      "d": 1
+    },
+    {
+      "n": 80,
+      "d": 1
+    },
+    {
+      "n": 40,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 7,
+  "pair": [
+    0,
+    6
+  ],
+  "prompt": "product",
+  "equation": "8 × 10 = 80",
+  "explanation": "8 times 10 equals 80.",
+  "alt": "Beequation Pro number puzzle, Hive No. 55. 9 pointy-top hexagon cells, read row by row from left to right: 8, 103, 70, 84, 91, 90, 10, 80, 40. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
