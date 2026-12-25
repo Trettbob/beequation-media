@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-26",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 56,
+  "cells": [
+    {
+      "n": 122,
+      "d": 1
+    },
+    {
+      "n": 205,
+      "d": 1
+    },
+    {
+      "n": 132,
+      "d": 1
+    },
+    {
+      "n": 43,
+      "d": 1
+    },
+    {
+      "n": 203,
+      "d": 1
+    },
+    {
+      "n": 160,
+      "d": 1
+    },
+    {
+      "n": 30,
+      "d": 1
+    },
+    {
+      "n": 27,
+      "d": 1
+    },
+    {
+      "n": 20,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 4,
+  "pair": [
+    3,
+    5
+  ],
+  "prompt": "sum",
+  "equation": "43 + 160 = 203",
+  "explanation": "43 plus 160 equals 203.",
+  "alt": "Beequation Pro number puzzle, Hive No. 56. 9 pointy-top hexagon cells, read row by row from left to right: 122, 205, 132, 43, 203, 160, 30, 27, 20. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
