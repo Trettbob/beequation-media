@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 57,
+  "cells": [
+    {
+      "n": 39,
+      "d": 1
+    },
+    {
+      "n": 29,
+      "d": 1
+    },
+    {
+      "n": 118,
+      "d": 1
+    },
+    {
+      "n": 97,
+      "d": 1
+    },
+    {
+      "n": 176,
+      "d": 1
+    },
+    {
+      "n": 174,
+      "d": 1
+    },
+    {
+      "n": 203,
+      "d": 1
+    },
+    {
+      "n": 122,
+      "d": 1
+    },
+    {
+      "n": 108,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 6,
+  "pair": [
+    1,
+    5
+  ],
+  "prompt": "sum",
+  "equation": "29 + 174 = 203",
+  "explanation": "29 plus 174 equals 203.",
+  "alt": "Beequation Pro number puzzle, Hive No. 57. 9 pointy-top hexagon cells, read row by row from left to right: 39, 29, 118, 97, 176, 174, 203, 122, 108. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
