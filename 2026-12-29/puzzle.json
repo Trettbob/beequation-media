@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-29",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 59,
+  "cells": [
+    {
+      "n": 9,
+      "d": 1
+    },
+    {
+      "n": 81,
+      "d": 1
+    },
+    {
+      "n": 152,
+      "d": 1
+    },
+    {
+      "n": 225,
+      "d": 1
+    },
+    {
+      "n": 88,
+      "d": 1
+    },
+    {
+      "n": 5,
+      "d": 1
+    },
+    {
+      "n": 14,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 9,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 1,
+  "pair": [
+    0,
+    8
+  ],
+  "prompt": "product",
+  "equation": "9 × 9 = 81",
+  "explanation": "9 times 9 equals 81.",
+  "alt": "Beequation Pro number puzzle, Hive No. 59. 9 pointy-top hexagon cells, read row by row from left to right: 9, 81, 152, 225, 88, 5, 14, 11, 9. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
