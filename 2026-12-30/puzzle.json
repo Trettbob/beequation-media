@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-30",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 60,
+  "cells": [
+    {
+      "n": 12,
+      "d": 1
+    },
+    {
+      "n": 124,
+      "d": 1
+    },
+    {
+      "n": 156,
+      "d": 1
+    },
+    {
+      "n": 48,
+      "d": 1
+    },
+    {
+      "n": 167,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 219,
+      "d": 1
+    },
+    {
+      "n": 232,
+      "d": 1
+    },
+    {
+      "n": 118,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 4,
+  "pair": [
+    2,
+    5
+  ],
+  "prompt": "sum",
+  "equation": "156 + 11 = 167",
+  "explanation": "156 plus 11 equals 167.",
+  "alt": "Beequation Pro number puzzle, Hive No. 60. 9 pointy-top hexagon cells, read row by row from left to right: 12, 124, 156, 48, 167, 11, 219, 232, 118. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
