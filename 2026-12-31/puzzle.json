@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-31",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 61,
+  "cells": [
+    {
+      "n": 227,
+      "d": 1
+    },
+    {
+      "n": 49,
+      "d": 1
+    },
+    {
+      "n": 40,
+      "d": 1
+    },
+    {
+      "n": 171,
+      "d": 1
+    },
+    {
+      "n": 116,
+      "d": 1
+    },
+    {
+      "n": 117,
+      "d": 1
+    },
+    {
+      "n": 237,
+      "d": 1
+    },
+    {
+      "n": 77,
+      "d": 1
+    },
+    {
+      "n": 107,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 5,
+  "pair": [
+    2,
+    7
+  ],
+  "prompt": "sum",
+  "equation": "40 + 77 = 117",
+  "explanation": "40 plus 77 equals 117.",
+  "alt": "Beequation Pro number puzzle, Hive No. 61. 9 pointy-top hexagon cells, read row by row from left to right: 227, 49, 40, 171, 116, 117, 237, 77, 107. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
