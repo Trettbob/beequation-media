@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-01",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 62,
+  "cells": [
+    {
+      "n": 30,
+      "d": 1
+    },
+    {
+      "n": 154,
+      "d": 1
+    },
+    {
+      "n": 12,
+      "d": 1
+    },
+    {
+      "n": 169,
+      "d": 1
+    },
+    {
+      "n": 11,
+      "d": 1
+    },
+    {
+      "n": 200,
+      "d": 1
+    },
+    {
+      "n": 108,
+      "d": 1
+    },
+    {
+      "n": 171,
+      "d": 1
+    },
+    {
+      "n": 9,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 6,
+  "pair": [
+    2,
+    8
+  ],
+  "prompt": "product",
+  "equation": "12 × 9 = 108",
+  "explanation": "12 times 9 equals 108.",
+  "alt": "Beequation Pro number puzzle, Hive No. 62. 9 pointy-top hexagon cells, read row by row from left to right: 30, 154, 12, 169, 11, 200, 108, 171, 9. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
