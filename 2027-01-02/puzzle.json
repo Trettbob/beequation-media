@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-02",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 63,
+  "cells": [
+    {
+      "n": 132,
+      "d": 1
+    },
+    {
+      "n": 65,
+      "d": 1
+    },
+    {
+      "n": 10,
+      "d": 1
+    },
+    {
+      "n": 162,
+      "d": 1
+    },
+    {
+      "n": 134,
+      "d": 1
+    },
+    {
+      "n": 3,
+      "d": 1
+    },
+    {
+      "n": 30,
+      "d": 1
+    },
+    {
+      "n": 4,
+      "d": 1
+    },
+    {
+      "n": 5,
+      "d": 1
+    }
+  ],
+  "op": "mul",
+  "answer": 6,
+  "pair": [
+    2,
+    5
+  ],
+  "prompt": "product",
+  "equation": "10 × 3 = 30",
+  "explanation": "10 times 3 equals 30.",
+  "alt": "Beequation Pro number puzzle, Hive No. 63. 9 pointy-top hexagon cells, read row by row from left to right: 132, 65, 10, 162, 134, 3, 30, 4, 5. Find the number made by multiplying two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
