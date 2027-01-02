@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-03",
+  "mode": "mixed",
+  "variant": "pro",
+  "tier": 5,
+  "seed": null,
+  "hive": 64,
+  "cells": [
+    {
+      "n": 34,
+      "d": 1
+    },
+    {
+      "n": 208,
+      "d": 1
+    },
+    {
+      "n": 181,
+      "d": 1
+    },
+    {
+      "n": 174,
+      "d": 1
+    },
+    {
+      "n": 203,
+      "d": 1
+    },
+    {
+      "n": 213,
+      "d": 1
+    },
+    {
+      "n": 148,
+      "d": 1
+    },
+    {
+      "n": 56,
+      "d": 1
+    },
+    {
+      "n": 205,
+      "d": 1
+    }
+  ],
+  "op": "add",
+  "answer": 1,
+  "pair": [
+    0,
+    3
+  ],
+  "prompt": "sum",
+  "equation": "34 + 174 = 208",
+  "explanation": "34 plus 174 equals 208.",
+  "alt": "Beequation Pro number puzzle, Hive No. 64. 9 pointy-top hexagon cells, read row by row from left to right: 34, 208, 181, 174, 203, 213, 148, 56, 205. Find the number made by adding two other cells.",
+  "videoCoverMs": 4000,
+  "files": {
+    "question": {
+      "tall": "question-tall.png",
+      "ig": "question-ig.png",
+      "square": "question-square.png",
+      "square-swipe": "question-square-swipe.png",
+      "portrait": "question-portrait.png",
+      "pin": "question-pin.png"
+    },
+    "answer": {
+      "tall": "answer-tall.png",
+      "ig": "answer-ig.png",
+      "square": "answer-square.png",
+      "square-swipe": "answer-square-swipe.png",
+      "portrait": "answer-portrait.png",
+      "pin": "answer-pin.png"
+    },
+    "video": "question-video.mp4"
+  }
+}
